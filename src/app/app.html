@@ -1,29 +1,21 @@
 <main class="dashboard">
-  <h1>
-    Crypto Price Tracker
-  </h1>
+  <h1>Crypto Price Tracker</h1>
 
   <section class="card">
-    <p class="card_label">
-      Bitcoin price
-    </p>
+    <p class="card_label">Bitcoin price</p>
     <p class="card_price">
-      {{ price() | currency: 'USD':'symbol':'1.2-2'}}
+      {{ price() | currency: 'USD' : 'symbol' : '1.2-2' }}
     </p>
     <p>
-      {{status()}}
+      {{ status() }}
     </p>
-    <p>
-      Last updated: {{lastUpdated() || 'Not yet'}}
-    </p>
+    <p>Last updated: {{ lastUpdated() || 'Not yet' }}</p>
 
     <div class="buttons">
       <button (click)="togglePolling()">
-        {{isRunning()? 'Pause' : 'Resume'}}
+        {{ isRunning() ? 'Pause' : 'Resume' }}
       </button>
-      <button (click)="refreshNow()">
-        Refresh Now
-      </button>
+      <button (click)="refreshNow()">Refresh Now</button>
     </div>
   </section>
 </main>

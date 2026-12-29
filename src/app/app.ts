@@ -1,5 +1,5 @@
 import { Component, OnDestroy, OnInit, signal } from '@angular/core';
-import { BehaviorSubject, EMPTY, Subject, from, interval, merge, timer } from 'rxjs';
+import { BehaviorSubject, EMPTY, Subject, interval, merge, timer } from 'rxjs';
 
 import { map, startWith, switchMap, takeUntil } from 'rxjs';
 import { CurrencyPipe } from '@angular/common';
